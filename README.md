@@ -14,13 +14,13 @@ x install libfido2
 
 ## Code insight
 
-Total: **38,958** lines of code across **173** files in the top 5 languages.
+Total: **39,331** lines of code across **174** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,976 | 1,715 | 6,185 | 120 |
+| C | 33,329 | 1,755 | 6,229 | 121 |
 | CHeader | 3,525 | 1,029 | 704 | 32 |
-| CMake | 1,215 | 70 | 126 | 8 |
+| CMake | 1,234 | 70 | 126 | 8 |
 | Sh | 459 | 71 | 65 | 9 |
 | PowerShell | 372 | 50 | 48 | 4 |
 
@@ -31,22 +31,22 @@ Total: **38,958** lines of code across **173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 756 · **Forks**: 201 · **Open issues**: 270 · **Contributors**: 78
+- **Stars**: 756 · **Forks**: 201 · **Open issues**: 270 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 577 · **Open PRs**: 18 · **Closed issues**: 256 · **Open issues**: 14 · **Commits**: 2156
+- **Releases**: 0 · **Merged PRs**: 580 · **Open PRs**: 14 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2163
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 14 | 11 | 1 | 4 | 0 |
-| 90d | 2026-09-01 | 0 | 14 | 12 | 2 | 4 | 0 |
-| last180d | 2026-06-03 | 0 | 17 | 13 | 5 | 6 | 0 |
-| 360d | 2025-12-05 | 0 | 63 | 13 | 13 | 7 | 0 |
-| last720d | 2024-12-10 | 0 | 99 | 13 | 21 | 10 | 210 |
+| 30d | 2026-11-01 | 0 | 7 | 2 | 1 | 0 | 13 |
+| last60d | 2026-10-02 | 0 | 17 | 7 | 2 | 3 | 25 |
+| 90d | 2026-09-02 | 0 | 17 | 8 | 3 | 3 | 30 |
+| last180d | 2026-06-04 | 0 | 20 | 9 | 6 | 5 | 34 |
+| 360d | 2025-12-06 | 0 | 66 | 9 | 14 | 6 | 143 |
+| last720d | 2024-12-11 | 0 | 102 | 9 | 22 | 9 | 217 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:18:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:58:45Z._
