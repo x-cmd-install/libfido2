@@ -31,22 +31,22 @@ Total: **39,332** lines of code across **174** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 766 · **Forks**: 203 · **Open issues**: 270 · **Contributors**: 81
+- **Stars**: 767 · **Forks**: 204 · **Open issues**: 270 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 582 · **Open PRs**: 15 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2165
+- **Releases**: 0 · **Merged PRs**: 582 · **Open PRs**: 16 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2165
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 9 | 2 | 1 | 0 | 15 |
-| last60d | 2026-10-11 | 0 | 15 | 7 | 2 | 3 | 25 |
-| 90d | 2026-09-11 | 0 | 19 | 9 | 2 | 3 | 32 |
-| last180d | 2026-06-13 | 0 | 22 | 10 | 5 | 4 | 34 |
-| 360d | 2025-12-15 | 0 | 66 | 10 | 13 | 6 | 145 |
-| last720d | 2024-12-20 | 0 | 103 | 10 | 22 | 9 | 218 |
+| 30d | 2026-11-11 | 0 | 9 | 3 | 1 | 0 | 15 |
+| last60d | 2026-10-12 | 0 | 15 | 8 | 2 | 3 | 25 |
+| 90d | 2026-09-12 | 0 | 19 | 10 | 2 | 3 | 32 |
+| last180d | 2026-06-14 | 0 | 22 | 11 | 5 | 4 | 34 |
+| 360d | 2025-12-16 | 0 | 66 | 11 | 13 | 6 | 145 |
+| last720d | 2024-12-21 | 0 | 103 | 11 | 22 | 9 | 218 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:57:18Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:06:15Z._
