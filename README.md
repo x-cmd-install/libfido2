@@ -14,11 +14,11 @@ x install libfido2
 
 ## Code insight
 
-Total: **39,332** lines of code across **174** files in the top 5 languages.
+Total: **39,397** lines of code across **174** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 33,330 | 1,755 | 6,229 | 121 |
+| C | 33,395 | 1,764 | 6,240 | 121 |
 | CHeader | 3,525 | 1,029 | 704 | 32 |
 | CMake | 1,234 | 70 | 126 | 8 |
 | Sh | 459 | 71 | 65 | 9 |
@@ -31,22 +31,22 @@ Total: **39,332** lines of code across **174** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 768 · **Forks**: 204 · **Open issues**: 270 · **Contributors**: 81
+- **Stars**: 769 · **Forks**: 205 · **Open issues**: 270 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 582 · **Open PRs**: 17 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2165
+- **Releases**: 0 · **Merged PRs**: 585 · **Open PRs**: 15 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 8 | 4 | 0 | 0 | 14 |
-| last60d | 2026-10-14 | 0 | 15 | 9 | 2 | 3 | 22 |
-| 90d | 2026-09-14 | 0 | 19 | 11 | 2 | 3 | 32 |
-| last180d | 2026-06-16 | 0 | 20 | 12 | 5 | 4 | 33 |
-| 360d | 2025-12-18 | 0 | 65 | 12 | 13 | 6 | 144 |
-| last720d | 2024-12-23 | 0 | 103 | 12 | 22 | 9 | 218 |
+| 30d | 2026-11-14 | 0 | 11 | 2 | 0 | 0 | 17 |
+| last60d | 2026-10-15 | 0 | 18 | 7 | 2 | 3 | 25 |
+| 90d | 2026-09-15 | 0 | 22 | 9 | 2 | 3 | 35 |
+| last180d | 2026-06-17 | 0 | 23 | 10 | 5 | 4 | 36 |
+| 360d | 2025-12-19 | 0 | 68 | 10 | 13 | 6 | 147 |
+| last720d | 2024-12-24 | 0 | 106 | 10 | 22 | 9 | 221 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:24:04Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:54:18Z._
