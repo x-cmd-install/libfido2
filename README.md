@@ -35,18 +35,18 @@ Total: **39,397** lines of code across **174** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 585 · **Open PRs**: 17 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2168
+- **Releases**: 0 · **Merged PRs**: 585 · **Open PRs**: 18 · **Closed issues**: 257 · **Open issues**: 13 · **Commits**: 2168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 11 | 4 | 0 | 0 | 17 |
-| last60d | 2026-10-20 | 0 | 16 | 6 | 2 | 0 | 25 |
-| 90d | 2026-09-20 | 0 | 22 | 11 | 2 | 3 | 35 |
-| last180d | 2026-06-22 | 0 | 23 | 12 | 5 | 4 | 36 |
-| 360d | 2025-12-24 | 0 | 68 | 12 | 13 | 6 | 147 |
-| last720d | 2024-12-29 | 0 | 106 | 12 | 22 | 9 | 221 |
+| 30d | 2026-11-20 | 0 | 8 | 5 | 0 | 0 | 9 |
+| last60d | 2026-10-21 | 0 | 15 | 7 | 2 | 0 | 19 |
+| 90d | 2026-09-21 | 0 | 22 | 12 | 2 | 3 | 35 |
+| last180d | 2026-06-23 | 0 | 23 | 13 | 5 | 4 | 36 |
+| 360d | 2025-12-25 | 0 | 68 | 13 | 13 | 6 | 147 |
+| last720d | 2024-12-30 | 0 | 106 | 13 | 22 | 9 | 221 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:09:01Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:52:29Z._
