@@ -41,12 +41,12 @@ Total: **39,397** lines of code across **174** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 8 | 5 | 0 | 0 | 9 |
-| last60d | 2026-10-21 | 0 | 15 | 7 | 2 | 0 | 19 |
-| 90d | 2026-09-21 | 0 | 22 | 12 | 2 | 3 | 35 |
-| last180d | 2026-06-23 | 0 | 23 | 13 | 5 | 4 | 36 |
-| 360d | 2025-12-25 | 0 | 68 | 13 | 13 | 6 | 147 |
-| last720d | 2024-12-30 | 0 | 106 | 13 | 22 | 9 | 221 |
+| 30d | 2026-11-21 | 0 | 8 | 5 | 0 | 0 | 9 |
+| last60d | 2026-10-22 | 0 | 15 | 7 | 2 | 0 | 19 |
+| 90d | 2026-09-22 | 0 | 22 | 12 | 2 | 3 | 35 |
+| last180d | 2026-06-24 | 0 | 23 | 13 | 5 | 4 | 36 |
+| 360d | 2025-12-26 | 0 | 68 | 13 | 13 | 6 | 147 |
+| last720d | 2024-12-31 | 0 | 106 | 13 | 22 | 9 | 221 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:52:29Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:28:03Z._
