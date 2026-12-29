@@ -14,13 +14,13 @@ x install libfido2
 
 ## Code insight
 
-Total: **39,397** lines of code across **174** files in the top 5 languages.
+Total: **40,321** lines of code across **176** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 33,395 | 1,764 | 6,240 | 121 |
-| CHeader | 3,525 | 1,029 | 704 | 32 |
-| CMake | 1,234 | 70 | 126 | 8 |
+| C | 34,230 | 1,777 | 6,375 | 122 |
+| CHeader | 3,594 | 1,058 | 716 | 33 |
+| CMake | 1,254 | 70 | 126 | 8 |
 | Sh | 459 | 71 | 65 | 9 |
 | PowerShell | 372 | 50 | 48 | 4 |
 
@@ -31,22 +31,41 @@ Total: **39,397** lines of code across **174** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 775 · **Forks**: 207 · **Open issues**: 271 · **Contributors**: 83
+- **Stars**: 775 · **Forks**: 207 · **Open issues**: 272 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 585 · **Open PRs**: 25 · **Closed issues**: 257 · **Open issues**: 14 · **Commits**: 2168
+- **Releases**: 0 · **Merged PRs**: 586 · **Open PRs**: 28 · **Closed issues**: 257 · **Open issues**: 15 · **Commits**: 2177
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 6 | 11 | 0 | 1 | 4 |
-| last60d | 2026-10-29 | 0 | 13 | 13 | 2 | 1 | 18 |
-| 90d | 2026-09-29 | 0 | 22 | 18 | 2 | 4 | 33 |
-| last180d | 2026-07-01 | 0 | 23 | 20 | 5 | 5 | 36 |
-| 360d | 2026-01-02 | 0 | 68 | 20 | 13 | 7 | 146 |
-| last720d | 2025-01-07 | 0 | 106 | 20 | 22 | 10 | 221 |
+| 30d | 2026-11-29 | 0 | 5 | 15 | 0 | 2 | 7 |
+| last60d | 2026-10-30 | 0 | 13 | 17 | 2 | 2 | 21 |
+| 90d | 2026-09-30 | 0 | 23 | 21 | 2 | 5 | 37 |
+| last180d | 2026-07-02 | 0 | 24 | 23 | 5 | 6 | 41 |
+| 360d | 2026-01-03 | 0 | 69 | 23 | 13 | 8 | 155 |
+| last720d | 2025-01-08 | 0 | 107 | 23 | 22 | 11 | 230 |
+
+## Distribution status
+
+Reported by **173** distros on [repology.org](https://repology.org/project/libfido2). **72** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.17.0` | ✅ latest |
+| Debian 14 | `1.17.0` | ✅ latest |
+| Debian 13 | `1.15.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.0` | ⚠️ outdated |
+| Arch | `1.17.0` | ✅ latest |
+| Homebrew | `1.17.0` | ✅ latest |
+| Fedora rawhide | `1.17.0` | ✅ latest |
+| Nix unstable | `1.17.0` | ✅ latest |
+| Void | `1.17.0` | ✅ latest |
+| Alpine edge | `1.17.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.16.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -57,4 +76,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:09:18Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:42Z._
