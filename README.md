@@ -31,41 +31,22 @@ Total: **40,321** lines of code across **176** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 775 · **Forks**: 207 · **Open issues**: 272 · **Contributors**: 84
+- **Stars**: 775 · **Forks**: 208 · **Open issues**: 272 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 586 · **Open PRs**: 28 · **Closed issues**: 257 · **Open issues**: 15 · **Commits**: 2177
+- **Releases**: 0 · **Merged PRs**: 586 · **Open PRs**: 29 · **Closed issues**: 257 · **Open issues**: 15 · **Commits**: 2177
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 5 | 15 | 0 | 2 | 7 |
-| last60d | 2026-10-30 | 0 | 13 | 17 | 2 | 2 | 21 |
-| 90d | 2026-09-30 | 0 | 23 | 21 | 2 | 5 | 37 |
-| last180d | 2026-07-02 | 0 | 24 | 23 | 5 | 6 | 41 |
-| 360d | 2026-01-03 | 0 | 69 | 23 | 13 | 8 | 155 |
-| last720d | 2025-01-08 | 0 | 107 | 23 | 22 | 11 | 230 |
-
-## Distribution status
-
-Reported by **173** distros on [repology.org](https://repology.org/project/libfido2). **72** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.17.0` | ✅ latest |
-| Debian 14 | `1.17.0` | ✅ latest |
-| Debian 13 | `1.15.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.0` | ⚠️ outdated |
-| Arch | `1.17.0` | ✅ latest |
-| Homebrew | `1.17.0` | ✅ latest |
-| Fedora rawhide | `1.17.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ✅ latest |
-| Void | `1.17.0` | ✅ latest |
-| Alpine edge | `1.17.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.16.0` | ⚠️ outdated |
+| 30d | 2026-11-30 | 0 | 5 | 16 | 0 | 2 | 7 |
+| last60d | 2026-10-31 | 0 | 12 | 18 | 1 | 2 | 21 |
+| 90d | 2026-10-01 | 0 | 23 | 22 | 2 | 5 | 37 |
+| last180d | 2026-07-03 | 0 | 24 | 24 | 4 | 6 | 41 |
+| 360d | 2026-01-04 | 0 | 69 | 24 | 13 | 8 | 155 |
+| last720d | 2025-01-09 | 0 | 107 | 24 | 22 | 11 | 230 |
 
 ## Improve this data
 
@@ -76,4 +57,4 @@ Install metadata for libfido2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:13:48Z._
